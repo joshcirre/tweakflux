@@ -20,10 +20,12 @@ final class Application extends SymfonyApplication
 
         parent::__construct('TweakFlux', $version);
 
-        $this->add(new ListCommand());
-        $this->add(new ApplyCommand());
-        $this->add(new CreateCommand());
-        $this->add(new BoostCommand());
-        $this->add(new UpdateCommand());
+        $this->addCommands([
+            new ListCommand(),
+            new ApplyCommand(),
+            new CreateCommand(),
+            new BoostCommand(),
+            new UpdateCommand(),
+        ]);
     }
 }

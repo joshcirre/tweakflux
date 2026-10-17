@@ -18,10 +18,10 @@
     ],
     "require": {
         "php": "^8.2",
-        "laravel/prompts": "^0.3"
+        "laravel/prompts": "^0.3.26"
     },
     "require-dev": {
-        "pestphp/pest": "^3.0 || ^4.0"
+        "pestphp/pest": "^3.0 || ^4.0 || ^5.0"
     },
     "autoload": {
         "psr-4": {
